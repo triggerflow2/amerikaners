@@ -8,9 +8,7 @@ export function SiteFooter() {
         <div>
           <span className="flex items-center gap-3">
             <Star className="h-5 w-5 text-flag-red" />
-            <span className="display text-3xl tracking-[0.18em] text-parchment">
-              Amerikaners
-            </span>
+            <span className="display text-3xl tracking-[0.18em] text-parchment">Amerikaners</span>
           </span>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
             Afrikaans for Americans. An informational resource for South Africans seeking

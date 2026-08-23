@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import heroFlag from "@/assets/hero-flag.jpg";
+import { Header } from "@/components/site/Header";
 import { StarField } from "./StarField";
-import { Star } from "./Star";
 
 const rise = {
   hidden: { opacity: 0, y: 28 },
@@ -36,25 +36,11 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1400px] flex-col justify-between px-6 pb-10 pt-8 md:px-14">
-        <nav className="flex items-center justify-between">
-          <span className="flex items-center gap-3">
-            <Star className="h-5 w-5 text-flag-red" />
-            <span className="display text-xl tracking-[0.22em] text-parchment">
-              Amerikaners
-            </span>
-          </span>
-          <span className="eyebrow hidden md:inline">Est. 2025 &middot; ZA &rarr; USA</span>
-        </nav>
+        <Header />
 
-        <div className="max-w-5xl py-16">
-          <motion.p
-            variants={rise}
-            custom={0}
-            initial="hidden"
-            animate="show"
-            className="eyebrow"
-          >
-            Amerikaners &mdash; Afrikaans for Americans
+        <div className="max-w-5xl pb-16 pt-14">
+          <motion.p variants={rise} custom={0} initial="hidden" animate="show" className="eyebrow">
+            Journey To Freedom
           </motion.p>
 
           <h1 className="mt-6 overflow-hidden">
@@ -63,7 +49,7 @@ export function Hero() {
               custom={1}
               initial="hidden"
               animate="show"
-              className="display block text-[clamp(3rem,11vw,9.5rem)] text-parchment"
+              className="display block text-[clamp(2.7rem,10vw,8.5rem)] text-parchment"
             >
               South Africa&rsquo;s
             </motion.span>
@@ -72,7 +58,7 @@ export function Hero() {
               custom={2}
               initial="hidden"
               animate="show"
-              className="display block text-[clamp(3rem,11vw,9.5rem)] text-flag-red"
+              className="display block text-[clamp(2.7rem,10vw,8.5rem)] text-flag-red"
               style={{
                 WebkitTextStroke: "1px color-mix(in oklab, var(--parchment) 35%, transparent)",
               }}
@@ -84,7 +70,7 @@ export function Hero() {
               custom={3}
               initial="hidden"
               animate="show"
-              className="display block text-[clamp(3rem,11vw,9.5rem)] text-parchment"
+              className="display block text-[clamp(2.7rem,10vw,8.5rem)] text-parchment"
             >
               Resettlement
             </motion.span>
@@ -117,8 +103,8 @@ export function Hero() {
               </span>
             </a>
             <p className="max-w-sm text-sm leading-relaxed text-muted-foreground">
-              An official referring partner for the U.S. Refugee Admissions Program. Free
-              access, always &mdash; no fees, no favours.
+              An official referring partner for the U.S. Refugee Admissions Program. Free access,
+              always &mdash; no fees, no favours.
             </p>
           </motion.div>
         </div>

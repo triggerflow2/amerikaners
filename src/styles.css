@@ -117,11 +117,7 @@
   --sidebar-ring: var(--brass);
 
   /* Composite tokens */
-  --gradient-stripes: repeating-linear-gradient(
-    180deg,
-    var(--flag-red) 0 3px,
-    transparent 3px 9px
-  );
+  --gradient-stripes: repeating-linear-gradient(180deg, var(--flag-red) 0 3px, transparent 3px 9px);
   --gradient-hero-veil: linear-gradient(
     100deg,
     var(--navy-deep) 12%,
@@ -136,10 +132,10 @@
     transparent
   );
   --shadow-panel: 0 24px 60px -28px oklch(0 0 0 / 0.75);
-  --shadow-glow-red: 0 0 0 1px color-mix(in oklab, var(--flag-red) 60%, transparent),
+  --shadow-glow-red:
+    0 0 0 1px color-mix(in oklab, var(--flag-red) 60%, transparent),
     0 18px 44px -22px color-mix(in oklab, var(--flag-red) 70%, transparent);
 }
-
 
 @layer base {
   * {
@@ -197,15 +193,34 @@
 
 /* Sharp diagonal-cut panel, replaces default rounded cards */
 @utility cut-panel {
-  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 22px 100%, 0 calc(100% - 22px));
+  clip-path: polygon(
+    0 0,
+    calc(100% - 22px) 0,
+    100% 22px,
+    100% 100%,
+    22px 100%,
+    0 calc(100% - 22px)
+  );
 }
 
 @utility cut-tl {
   clip-path: polygon(18px 0, 100% 0, 100% 100%, 0 100%, 0 18px);
 }
 
+/* Booklet spine: flag-red + brass leaf edge for story booklets */
+@utility booklet-spine {
+  background-image: linear-gradient(
+    90deg,
+    var(--flag-red) 0 6px,
+    color-mix(in oklab, var(--navy-deep) 18%, var(--parchment)) 6px 9px,
+    var(--brass) 9px 11px,
+    transparent 11px
+  );
+}
+
 @utility star-field {
-  background-image: radial-gradient(
+  background-image:
+    radial-gradient(
       circle at 20% 30%,
       color-mix(in oklab, var(--brass) 22%, transparent) 0 1px,
       transparent 1px
@@ -215,7 +230,9 @@
       color-mix(in oklab, var(--parchment) 16%, transparent) 0 1px,
       transparent 1px
     );
-  background-size: 90px 90px, 140px 140px;
+  background-size:
+    90px 90px,
+    140px 140px;
 }
 
 @utility noise {
@@ -225,10 +242,7 @@
     inset: 0;
     pointer-events: none;
     opacity: 0.35;
-    background-image: radial-gradient(
-      oklch(1 0 0 / 0.05) 1px,
-      transparent 1px
-    );
+    background-image: radial-gradient(oklch(1 0 0 / 0.05) 1px, transparent 1px);
     background-size: 3px 3px;
   }
 }
@@ -242,4 +256,3 @@
     transition-duration: 0.001ms !important;
   }
 }
-

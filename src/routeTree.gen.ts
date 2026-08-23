@@ -10,33 +10,233 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AmericanLifeRouteImport } from './routes/american-life'
+import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as RefugeeProgramRouteImport } from './routes/refugee-program'
+import { Route as ResourcesRouteImport } from './routes/resources'
+import { Route as StoriesRouteImport } from './routes/stories'
+import { Route as WorkFinanceRouteImport } from './routes/work-finance'
+import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as DashboardApplicationRouteImport } from './routes/dashboard.application'
+import { Route as DashboardDocumentsRouteImport } from './routes/dashboard.documents'
+import { Route as DashboardEligibilityRouteImport } from './routes/dashboard.eligibility'
+import { Route as DashboardFamilyRouteImport } from './routes/dashboard.family'
+import { Route as DashboardHelpRouteImport } from './routes/dashboard.help'
+import { Route as DashboardMessagesRouteImport } from './routes/dashboard.messages'
+import { Route as DashboardPreparationRouteImport } from './routes/dashboard.preparation'
+import { Route as DashboardResourcesRouteImport } from './routes/dashboard.resources'
+import { Route as DashboardStoriesRouteImport } from './routes/dashboard.stories'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AmericanLifeRoute = AmericanLifeRouteImport.update({
+  id: '/american-life',
+  path: '/american-life',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardRoute = DashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RefugeeProgramRoute = RefugeeProgramRouteImport.update({
+  id: '/refugee-program',
+  path: '/refugee-program',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResourcesRoute = ResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesRoute = StoriesRouteImport.update({
+  id: '/stories',
+  path: '/stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkFinanceRoute = WorkFinanceRouteImport.update({
+  id: '/work-finance',
+  path: '/work-finance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardIndexRoute = DashboardIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardApplicationRoute = DashboardApplicationRouteImport.update({
+  id: '/application',
+  path: '/application',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardDocumentsRoute = DashboardDocumentsRouteImport.update({
+  id: '/documents',
+  path: '/documents',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardEligibilityRoute = DashboardEligibilityRouteImport.update({
+  id: '/eligibility',
+  path: '/eligibility',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardFamilyRoute = DashboardFamilyRouteImport.update({
+  id: '/family',
+  path: '/family',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardHelpRoute = DashboardHelpRouteImport.update({
+  id: '/help',
+  path: '/help',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardMessagesRoute = DashboardMessagesRouteImport.update({
+  id: '/messages',
+  path: '/messages',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardPreparationRoute = DashboardPreparationRouteImport.update({
+  id: '/preparation',
+  path: '/preparation',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardResourcesRoute = DashboardResourcesRouteImport.update({
+  id: '/resources',
+  path: '/resources',
+  getParentRoute: () => DashboardRoute,
+} as any)
+const DashboardStoriesRoute = DashboardStoriesRouteImport.update({
+  id: '/stories',
+  path: '/stories',
+  getParentRoute: () => DashboardRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/american-life': typeof AmericanLifeRoute
+  '/dashboard': typeof DashboardRouteWithChildren
+  '/refugee-program': typeof RefugeeProgramRoute
+  '/resources': typeof ResourcesRoute
+  '/stories': typeof StoriesRoute
+  '/work-finance': typeof WorkFinanceRoute
+  '/dashboard/application': typeof DashboardApplicationRoute
+  '/dashboard/documents': typeof DashboardDocumentsRoute
+  '/dashboard/eligibility': typeof DashboardEligibilityRoute
+  '/dashboard/family': typeof DashboardFamilyRoute
+  '/dashboard/help': typeof DashboardHelpRoute
+  '/dashboard/messages': typeof DashboardMessagesRoute
+  '/dashboard/preparation': typeof DashboardPreparationRoute
+  '/dashboard/resources': typeof DashboardResourcesRoute
+  '/dashboard/stories': typeof DashboardStoriesRoute
+  '/dashboard/': typeof DashboardIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/american-life': typeof AmericanLifeRoute
+  '/refugee-program': typeof RefugeeProgramRoute
+  '/resources': typeof ResourcesRoute
+  '/stories': typeof StoriesRoute
+  '/work-finance': typeof WorkFinanceRoute
+  '/dashboard/application': typeof DashboardApplicationRoute
+  '/dashboard/documents': typeof DashboardDocumentsRoute
+  '/dashboard/eligibility': typeof DashboardEligibilityRoute
+  '/dashboard/family': typeof DashboardFamilyRoute
+  '/dashboard/help': typeof DashboardHelpRoute
+  '/dashboard/messages': typeof DashboardMessagesRoute
+  '/dashboard/preparation': typeof DashboardPreparationRoute
+  '/dashboard/resources': typeof DashboardResourcesRoute
+  '/dashboard/stories': typeof DashboardStoriesRoute
+  '/dashboard': typeof DashboardIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/american-life': typeof AmericanLifeRoute
+  '/dashboard': typeof DashboardRouteWithChildren
+  '/refugee-program': typeof RefugeeProgramRoute
+  '/resources': typeof ResourcesRoute
+  '/stories': typeof StoriesRoute
+  '/work-finance': typeof WorkFinanceRoute
+  '/dashboard/application': typeof DashboardApplicationRoute
+  '/dashboard/documents': typeof DashboardDocumentsRoute
+  '/dashboard/eligibility': typeof DashboardEligibilityRoute
+  '/dashboard/family': typeof DashboardFamilyRoute
+  '/dashboard/help': typeof DashboardHelpRoute
+  '/dashboard/messages': typeof DashboardMessagesRoute
+  '/dashboard/preparation': typeof DashboardPreparationRoute
+  '/dashboard/resources': typeof DashboardResourcesRoute
+  '/dashboard/stories': typeof DashboardStoriesRoute
+  '/dashboard/': typeof DashboardIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/american-life'
+    | '/dashboard'
+    | '/refugee-program'
+    | '/resources'
+    | '/stories'
+    | '/work-finance'
+    | '/dashboard/application'
+    | '/dashboard/documents'
+    | '/dashboard/eligibility'
+    | '/dashboard/family'
+    | '/dashboard/help'
+    | '/dashboard/messages'
+    | '/dashboard/preparation'
+    | '/dashboard/resources'
+    | '/dashboard/stories'
+    | '/dashboard/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/american-life'
+    | '/refugee-program'
+    | '/resources'
+    | '/stories'
+    | '/work-finance'
+    | '/dashboard/application'
+    | '/dashboard/documents'
+    | '/dashboard/eligibility'
+    | '/dashboard/family'
+    | '/dashboard/help'
+    | '/dashboard/messages'
+    | '/dashboard/preparation'
+    | '/dashboard/resources'
+    | '/dashboard/stories'
+    | '/dashboard'
+  id:
+    | '__root__'
+    | '/'
+    | '/american-life'
+    | '/dashboard'
+    | '/refugee-program'
+    | '/resources'
+    | '/stories'
+    | '/work-finance'
+    | '/dashboard/application'
+    | '/dashboard/documents'
+    | '/dashboard/eligibility'
+    | '/dashboard/family'
+    | '/dashboard/help'
+    | '/dashboard/messages'
+    | '/dashboard/preparation'
+    | '/dashboard/resources'
+    | '/dashboard/stories'
+    | '/dashboard/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AmericanLifeRoute: typeof AmericanLifeRoute
+  DashboardRoute: typeof DashboardRouteWithChildren
+  RefugeeProgramRoute: typeof RefugeeProgramRoute
+  ResourcesRoute: typeof ResourcesRoute
+  StoriesRoute: typeof StoriesRoute
+  WorkFinanceRoute: typeof WorkFinanceRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +248,159 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/american-life': {
+      id: '/american-life'
+      path: '/american-life'
+      fullPath: '/american-life'
+      preLoaderRoute: typeof AmericanLifeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard': {
+      id: '/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/refugee-program': {
+      id: '/refugee-program'
+      path: '/refugee-program'
+      fullPath: '/refugee-program'
+      preLoaderRoute: typeof RefugeeProgramRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resources': {
+      id: '/resources'
+      path: '/resources'
+      fullPath: '/resources'
+      preLoaderRoute: typeof ResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories': {
+      id: '/stories'
+      path: '/stories'
+      fullPath: '/stories'
+      preLoaderRoute: typeof StoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work-finance': {
+      id: '/work-finance'
+      path: '/work-finance'
+      fullPath: '/work-finance'
+      preLoaderRoute: typeof WorkFinanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/': {
+      id: '/dashboard/'
+      path: '/'
+      fullPath: '/dashboard/'
+      preLoaderRoute: typeof DashboardIndexRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/application': {
+      id: '/dashboard/application'
+      path: '/application'
+      fullPath: '/dashboard/application'
+      preLoaderRoute: typeof DashboardApplicationRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/documents': {
+      id: '/dashboard/documents'
+      path: '/documents'
+      fullPath: '/dashboard/documents'
+      preLoaderRoute: typeof DashboardDocumentsRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/eligibility': {
+      id: '/dashboard/eligibility'
+      path: '/eligibility'
+      fullPath: '/dashboard/eligibility'
+      preLoaderRoute: typeof DashboardEligibilityRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/family': {
+      id: '/dashboard/family'
+      path: '/family'
+      fullPath: '/dashboard/family'
+      preLoaderRoute: typeof DashboardFamilyRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/help': {
+      id: '/dashboard/help'
+      path: '/help'
+      fullPath: '/dashboard/help'
+      preLoaderRoute: typeof DashboardHelpRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/messages': {
+      id: '/dashboard/messages'
+      path: '/messages'
+      fullPath: '/dashboard/messages'
+      preLoaderRoute: typeof DashboardMessagesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/preparation': {
+      id: '/dashboard/preparation'
+      path: '/preparation'
+      fullPath: '/dashboard/preparation'
+      preLoaderRoute: typeof DashboardPreparationRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/resources': {
+      id: '/dashboard/resources'
+      path: '/resources'
+      fullPath: '/dashboard/resources'
+      preLoaderRoute: typeof DashboardResourcesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
+    '/dashboard/stories': {
+      id: '/dashboard/stories'
+      path: '/stories'
+      fullPath: '/dashboard/stories'
+      preLoaderRoute: typeof DashboardStoriesRouteImport
+      parentRoute: typeof DashboardRoute
+    }
   }
 }
 
+interface DashboardRouteChildren {
+  DashboardApplicationRoute: typeof DashboardApplicationRoute
+  DashboardDocumentsRoute: typeof DashboardDocumentsRoute
+  DashboardEligibilityRoute: typeof DashboardEligibilityRoute
+  DashboardFamilyRoute: typeof DashboardFamilyRoute
+  DashboardHelpRoute: typeof DashboardHelpRoute
+  DashboardMessagesRoute: typeof DashboardMessagesRoute
+  DashboardPreparationRoute: typeof DashboardPreparationRoute
+  DashboardResourcesRoute: typeof DashboardResourcesRoute
+  DashboardStoriesRoute: typeof DashboardStoriesRoute
+  DashboardIndexRoute: typeof DashboardIndexRoute
+}
+
+const DashboardRouteChildren: DashboardRouteChildren = {
+  DashboardApplicationRoute: DashboardApplicationRoute,
+  DashboardDocumentsRoute: DashboardDocumentsRoute,
+  DashboardEligibilityRoute: DashboardEligibilityRoute,
+  DashboardFamilyRoute: DashboardFamilyRoute,
+  DashboardHelpRoute: DashboardHelpRoute,
+  DashboardMessagesRoute: DashboardMessagesRoute,
+  DashboardPreparationRoute: DashboardPreparationRoute,
+  DashboardResourcesRoute: DashboardResourcesRoute,
+  DashboardStoriesRoute: DashboardStoriesRoute,
+  DashboardIndexRoute: DashboardIndexRoute,
+}
+
+const DashboardRouteWithChildren = DashboardRoute._addFileChildren(
+  DashboardRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AmericanLifeRoute: AmericanLifeRoute,
+  DashboardRoute: DashboardRouteWithChildren,
+  RefugeeProgramRoute: RefugeeProgramRoute,
+  ResourcesRoute: ResourcesRoute,
+  StoriesRoute: StoriesRoute,
+  WorkFinanceRoute: WorkFinanceRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

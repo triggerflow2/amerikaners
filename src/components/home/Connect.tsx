@@ -7,9 +7,7 @@ export function Connect() {
     <section className="relative overflow-hidden bg-navy px-6 py-24 md:px-14">
       <div className="mx-auto w-full max-w-[1400px]">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <h2 className="display text-[clamp(2rem,5vw,4.25rem)] text-parchment">
-            Connect with us
-          </h2>
+          <h2 className="display text-[clamp(2rem,5vw,4.25rem)] text-parchment">Connect with us</h2>
           <p className="eyebrow">Eight channels &middot; one community</p>
         </div>
 
